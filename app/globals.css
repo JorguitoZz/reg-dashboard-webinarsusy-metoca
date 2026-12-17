@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 40 20% 98%; --foreground: 220 25% 12%; --card: 0 0% 100%;
+  --muted: 40 15% 94%; --muted-foreground: 220 8% 42%; --border: 40 12% 88%;
+  --primary: 158 64% 26%; --primary-foreground: 0 0% 100%; --accent: 158 55% 94%;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 220 20% 8%; --foreground: 40 20% 94%; --card: 220 18% 11%;
+    --muted: 220 15% 15%; --muted-foreground: 220 8% 62%; --border: 220 14% 20%;
+    --primary: 158 55% 52%; --primary-foreground: 220 25% 8%; --accent: 158 30% 16%;
+  }
+}
+body { @apply bg-background text-foreground antialiased; font-family: ui-sans-serif, system-ui, sans-serif; }
+.tnum { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
